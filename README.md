@@ -34,3 +34,5 @@ Opening `index.html` directly also works, but downloads work best over http.
 
 ## Notes
 Fonts (Hanken Grotesk, Marcellus) load from Google Fonts. Add a `LICENSE` file of your choice and make sure you have rights to all images before publishing.
+
+![image alt](https://github.com/sMauryaSatya/4K-wallpaper/blob/aac7a12482a399a37a189d47033462e0602370f4/Royal-Enfield-Wet-Road-HD.jpg)
